@@ -5,7 +5,7 @@
 | 항목 | 내용 |
 |---|---|
 | 기간 | 2026.09 |
-| 형태 | 팀 프로젝트 (3인) |
+| 형태 | 팀 프로젝트 (4인) |
 | 언어 / 도구 | SystemVerilog, UVM 1.2, Synopsys VCS, Verdi |
 | 담당 | **UVM 검증 환경 설계 (`tb/tb_rv32i_uvm.sv`)**, datapath 수정 |
 
